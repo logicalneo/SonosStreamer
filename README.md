@@ -22,4 +22,20 @@ Requirements & Building from Source
 
 • OS: Windows 10 / Windows 11 (x64)
 • Python: 3.10+ (for running from source)
-• Optional: FxSound & VB-CABLE Virtual Audio Device
+• VB-CABLE Virtual Audio Device - https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack46.zip
+• FxSound (Optional) - https://www.fxsound.com/download
+
+Install Dependencies
+pip install numpy pyaudiowpatch soco pycaw comtypes pystray pillow pyinstaller
+
+Run from Source
+python audio.py
+
+Build Standalone Windows Package
+Place icon.ico and the extracted vbcable/ driver folder in the project root, then run:
+pyinstaller --noconfirm --onedir --windowed --contents-directory "dependencies" --name "SonosStreamer" --icon="icon.ico" --add-data "icon.ico;." --add-data "vbcable;vbcable" --hidden-import="pystray._win32" --hidden-import="pycaw" --hidden-import="comtypes" audio.py
+Use code with caution.
+
+Notes on Latency
+Sonos speakers enforce a fixed ~1.5-second multi-room Wi-Fi buffer on HTTP audio streams. For watching movies or YouTube on PC, set a -1500 ms (-1.5s) audio track sync offset in VLC or use a browser video-delay extension for lip-sync alignment.
+Requirements & Building from Source
