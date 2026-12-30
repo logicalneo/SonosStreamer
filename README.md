@@ -1,4 +1,4 @@
-#PC to Sonos Streamer
+# PC to Sonos Streamer
 
 A lightweight, low-latency Windows utility that streams live PC system audio (including FxSound EQ processing) directly to any Sonos speaker over Wi-Fi—with automatic audio routing, local speaker muting, hardware volume key sync, and system tray persistence.
 
