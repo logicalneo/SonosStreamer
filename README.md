@@ -22,7 +22,9 @@ Requirements & Building from Source
 
 • OS: Windows 10 / Windows 11 (x64)
 • Python: 3.10+ (for running from source)
+
 • VB-CABLE Virtual Audio Device - https://download.vb-audio.com/Download_CABLE/VBCABLE_Driver_Pack46.zip
+
 • FxSound (Optional) - https://www.fxsound.com/download
 
 Install Dependencies
